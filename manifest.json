@@ -1,0 +1,29 @@
+{
+    "name": "UHK Adblocker",
+    "version": "1.0",
+    "description": "Blocks ads using Chrome's Declarative Net Request API",
+    "manifest_version": 3,
+    "permissions": ["declarativeNetRequest"],
+    "host_permissions": ["<all_urls>"],
+    "action": {
+      "default_title": "Adblocker Enabled"
+    },
+    "background": {
+      "service_worker": "background.js"
+    },
+    "declarative_net_request": {
+      "rule_resources": [
+        {
+          "id": "ruleset_1",
+          "enabled": true,
+          "path": "rules.json"
+        }
+      ]
+    },
+    "icons": {
+      "16": "icons/logo_16x16.png",
+      "48": "icons/logo_48x48.png",
+      "128": "icons/logo_128x128.png"
+    }
+  }
+  
